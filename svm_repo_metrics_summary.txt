@@ -1,0 +1,21 @@
+SVM (LinearSVC) - Fraud Detection & Late Delivery - Performance Summary
+Reproduced from the repository notebook's SVM section
+======================================================================
+Rows used: 180519
+Training + evaluation time: 4.86 seconds
+
+FRAUD DETECTION
+  Accuracy : 97.75%
+  Recall   : 56.69%
+  F1-score : 28.40%
+  Confusion Matrix:
+[[35131   123]
+ [  689   161]]
+
+LATE DELIVERY PREDICTION
+  Accuracy : 98.85%
+  Recall   : 97.94%
+  F1-score : 98.96%
+  Confusion Matrix:
+[[15891   416]
+ [    0 19797]]
