@@ -1,0 +1,12 @@
+# Requirements for XG_SVM_model (SVM Classification + XGBoost Regression)
+# Install: pip install -r XG_requirements.txt
+pandas
+numpy
+matplotlib
+seaborn
+xgboost
+lightgbm
+tensorflow
+statsmodels
+scikit-learn
+ipython

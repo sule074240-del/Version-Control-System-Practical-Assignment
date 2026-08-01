@@ -1,0 +1,12 @@
+XGBoost Regression - Performance Summary
+============================================================
+Rows used: 180519
+Train/test split: 70/30
+
+SALES PREDICTION
+  MAE  : 2.9463
+  RMSE : 5.5752
+
+ORDER QUANTITY PREDICTION
+  MAE  : 0.0627
+  RMSE : 0.1177
