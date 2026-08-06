@@ -1,0 +1,6 @@
+SVM Sales and Revenue Prediction - Performance Summary
+============================================================
+MAE of sales is         : 2.946280944632242
+RMSE of sales is        : 5.57519100046774
+MAE of order quantity   : 0.06270737946033478
+RMSE of order quantity  : 0.1177144402597847
