@@ -1,0 +1,6 @@
+Decision Tree Classification Metrics
+
+Accuracy: 0.975570573897629
+Precision: 0.9783037475345168
+Recall: 0.9771177451128958
+F1 Score: 0.977710386656558
