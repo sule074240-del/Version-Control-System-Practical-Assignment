@@ -9,11 +9,11 @@ Additionally, students will implement and compare multiple machine learning mode
 
 This project combines three complementary machine learning models trained on the DataCo Smart Supply Chain dataset, each contributed by a different team member:
 
-- **SVM Classification (RBF Kernel)** — by Suleiman Farah: Predicts late delivery of orders and detects suspected fraud. Uses a 20,000-row subsample (RBF SVM complexity is $O(n^2)$) with `StandardScaler` normalization. Evaluated via accuracy, precision, recall, F1-score, and a confusion matrix.
+- **SVM Classification (LinearSVC)** — by Suleiman Farah: Predicts suspected fraud and late delivery of orders. Fraud detection achieved 97.75% accuracy, 56.69% recall, and 28.40% F1-score; late delivery prediction achieved 98.85% accuracy, 97.94% recall, and 98.96% F1-score.
 
 - **Decision Tree Classification** — by Amina: Predicts late delivery risk. Achieved 97.6% accuracy, 97.8% precision, 97.7% recall, and 97.8% F1-score.
 
-- **XGBoost Regression** — by Steve Lutali: Predicts sales revenue and order quantity. Uses the full 180,519-row dataset with `MinMaxScaler` and one-hot encoded categorical features. Evaluated via Mean Absolute Error (MAE) and Root Mean Square Error (RMSE). Achieved MAE of 2.95 and RMSE of 5.58 for sales, and MAE of 0.063 and RMSE of 0.118 for quantity.
+- **XGBoost Regression** — by Steve Lutali: Predicts sales revenue and order quantity. Achieved MAE of 2.95 and RMSE of 5.58 for sales, and MAE of 0.063 and RMSE of 0.118 for quantity.
 
 Each model uses its own dedicated script/notebook (`svm_from_repo_notebook.py`, `Decision_Tree_model.py`, `XG_boost_model.py`) and its own metrics summary file, since different model families require different preprocessing strategies.
 
